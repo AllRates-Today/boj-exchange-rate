@@ -32,12 +32,12 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-11-26 by Bank of Japan — 2 rates. Updated 2026-11-30.</summary>
+<summary>Table as text: published 2026-11-30 by Bank of Japan — 2 rates. Updated 2026-12-02.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| USD | JPY | middle | 159.2 |
-| USD | JPY | spot | 159.17 |
+| USD | JPY | middle | 159.5 |
+| USD | JPY | spot | 159.63 |
 
 </details>
 
